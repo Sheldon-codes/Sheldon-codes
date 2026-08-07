@@ -1,5 +1,80 @@
-# 💫 About Me:
-### 👋 Hi there, I'm Shadi  <br><br>---<br><br>### 🌱 I'm currently working on  <br>- A financial mobile app that helps users track expenses, send money, and manage payments  <br><br>### 🤝 I'm looking to collaborate on  <br>- Flutter apps with Firebase backend integrations  <br>- Cool open-source projects in fintech and edtech  <br><br>### 🙋 I'm looking for help with  <br>- Optimizing real-time analytics using Firebase Functions  <br>- Improving CI/CD pipelines for mobile projects  <br><br>### 📖 I'm currently learning  <br>- Advanced React for dashboards and admin systems  <br>- Cloud functions and serverless architectures  <br><br>### 💬 Ask me about  <br>- Flutter app development  <br>- Firebase authentication and Firestore setups  <br>- School ERP and attendance tracking solutions  <br><br>### 😄 Fun fact  <br>- I once turned my phone into an IR remote to control my Arduino robot 🚀  <br>
+# 💫 About Me
+
+### 👋 Hi, I'm Shadi
+
+I'm a **Software Developer & Product Builder** focused on building scalable mobile, web, backend, and AI-powered applications.
+
+I enjoy working across the full development lifecycle — from designing intuitive interfaces and mobile experiences to building APIs, databases, cloud infrastructure, real-time systems, analytics, and production-ready architectures.
+
+### 🚀 What I'm Building
+
+* 🏠 **KejaYangu** — a property and services marketplace designed to make discovering rental properties and local services easier.
+* 🏢 **Property Management Systems** — platforms for landlords, property owners, agencies, tenants, leases, payments, analytics, and portfolio management.
+* 🤖 **AI-powered platforms** — integrating LLMs, conversational assistants, automation, persistent memory, tool execution, and multi-provider AI architectures.
+* 📊 **Management dashboards & analytics systems** — building data-heavy interfaces, reporting systems, real-time analytics, and operational tools.
+* 📱 Mobile applications with **Flutter**, backed by scalable APIs and cloud services.
+
+### 💻 What I Work With
+
+I primarily build with:
+
+* **Mobile:** Flutter, Dart, Kotlin, Android
+* **Frontend:** React, Next.js, TypeScript, JavaScript, Vite
+* **Backend:** NestJS, Node.js, Laravel, Express
+* **Databases:** MongoDB, PostgreSQL, MySQL, Firestore, Redis
+* **Cloud & Infrastructure:** Firebase, Google Cloud, Docker, Vercel
+* **AI:** LLM integrations, AI assistants, multi-provider AI systems, RAG, automation, and agentic workflows
+* **Tools:** Git, GitHub, Figma, CI/CD, REST APIs, WebSockets & real-time systems
+
+### 🧠 Things I'm Interested In
+
+* Scalable software architecture
+* AI-powered applications and autonomous agents
+* FinTech, PropTech and EdTech
+* Distributed and real-time systems
+* Backend performance optimization
+* Developer tooling and automation
+* Product design and user experience
+* Turning ideas into production-ready software
+
+### 🤝 I'm Open to Collaborating On
+
+* Flutter and cross-platform mobile applications
+* Full-stack SaaS products
+* AI-powered applications
+* FinTech, PropTech and EdTech platforms
+* Open-source developer tools
+* Interesting products solving real-world problems
+
+### 📚 Currently Exploring
+
+* Production-grade AI agent architectures
+* Multi-provider LLM systems
+* Advanced NestJS backend architecture
+* Scalable event-driven systems
+* Redis caching and background processing
+* High-performance analytics systems
+* Cloud infrastructure and DevOps
+* Advanced React and frontend architecture
+
+### 💬 Ask Me About
+
+* Flutter architecture and mobile development
+* React / Next.js applications
+* NestJS backend development
+* Firebase integrations
+* MongoDB & PostgreSQL
+* Building SaaS platforms
+* AI integrations and LLM-powered features
+* System architecture
+* Turning product ideas into working applications
+
+### ⚡ A Little More About Me
+
+I enjoy working on projects where **software engineering meets product thinking** — not just writing code, but figuring out how the entire system should work, scale, feel, and solve a real problem.
+
+And yes — I once turned my phone into an **IR remote for an Arduino robot**. 🤖📱
+
 
 
 ## 🌐 Socials:
